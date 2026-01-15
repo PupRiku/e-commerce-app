@@ -19,25 +19,25 @@
   },
   "homepage": "https://github.com/PupRiku/e-commerce-app#readme",
   "dependencies": {
-    "body-parser": "^1.19.0",
+    "body-parser": "^1.20.3",
     "cors": "^2.8.5",
     "dotenv": "^8.2.0",
-    "express": "^4.17.1",
-    "express-session": "^1.17.1",
+    "express": "^4.21.2",
+    "express-session": "^1.18.2",
     "fs": "^0.0.1-security",
     "http-errors": "^1.7.2",
     "js-yaml": "^4.0.0",
-    "moment": "^2.29.1",
-    "passport": "^0.4.1",
+    "moment": "^2.29.4",
+    "passport": "^0.6.0",
     "passport-local": "^1.0.0",
     "path": "^0.12.7",
     "pg": "^8.5.1",
-    "pg-promise": "^10.9.2",
+    "pg-promise": "^11.5.5",
     "stripe": "^8.135.0",
     "swagger-jsdoc": "^6.0.2",
-    "swagger-ui-express": "^4.1.6"
+    "swagger-ui-express": "^4.6.3"
   },
   "devDependencies": {
-    "nodemon": "^2.0.7"
+    "nodemon": "^2.0.22"
   }
 }
